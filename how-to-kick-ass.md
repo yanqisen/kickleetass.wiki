@@ -15,6 +15,6 @@
 3.写题解
 
 # 公共信息
-[slack](https://offercome.slack.com/archives/C0111NF9TGE)
+commulicate: [slack](https://offercome.slack.com/archives/C0111NF9TGE)
 
-[github](https://github.com/yanqisen/kickleetass)
+collaboration: [github](https://github.com/yanqisen/kickleetass)
